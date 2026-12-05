@@ -85,13 +85,6 @@ Manual resume screening is slow, inconsistent, and hard to audit across hiring t
 - **Communications Tab**: Ready-to-send personalized Outreach Email, constructive Rejection Email, and internal Recruiter Notes with one-click copy.
 - **Raw Resume Tab**: Full extracted resume text for verification.
 
-### 6. screenshots
-![alt text](<Screenshot 2026-12-05 122105.png>)
-![alt text](<Screenshot 2026-12-05 122128.png>)
-![alt text](<Screenshot 2026-12-05 122158.png>)
-![alt text](<Screenshot 2026-12-05 122214.png>)
-![alt text](<Screenshot 2026-12-05 122214-1.png>)
-
 ### 7. Live Phone Screen Interview Kit Runner
 - Interactive interview runner with 1–5 star ratings per probe, positive/red-flag signal checkboxes, live average score calculation, per-question notes, overall verdict selector, and Markdown interview notes export.
 
