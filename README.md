@@ -47,14 +47,14 @@ Manual resume screening is slow, inconsistent, and hard to audit across hiring t
 
 ## Screenshots
 
-### Active Rankings & Tiered Leaderboard
-![Active Rankings Leaderboard](docs/screenshots/leaderboard.png)
-
 ### Job Analysis & 5-Pillar Scoring Rubric
 ![Job Analysis and 5-Pillar Scoring Rubric](docs/screenshots/job-analysis.png)
 
 ### Multi-Format Resume Ingestion & Batch Queue
 ![Candidate Resume Ingestion and Batch Queue](docs/screenshots/resume-ingestion.png)
+
+### Active Rankings & Tiered Leaderboard
+![Active Rankings Leaderboard](docs/screenshots/leaderboard.png)
 
 ---
 
